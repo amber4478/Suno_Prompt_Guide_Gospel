@@ -15,7 +15,7 @@ Christian music is not just one "sound." It is a massive umbrella. A Southern Go
 * **Structure Tags:** Using tags like [Build-up], [Spontaneous Worship], or [Chorus: Grand] tells the AI how to move the heart.
 
 > [!TIP]
-> You can grab the full guide with over 32 music categories (including Christian Hip Hop and Celtic Worship) right here on Gumroad: [Suno AI Prompt Guide for Christian Music]([YOUR_GUMROAD_LINK)](https://sevensky.gumroad.com/?section=fWVZlV80sFLWlEOX9vdUKw%3D%3D).
+> You can grab the full guide with over 32 music categories (including Christian Hip Hop and Celtic Worship) on Gumroad: [**Download the Full 300+ Prompt Guide on Gumroad**](https://sevensky.gumroad.com/?section=fWVZlV80sFLWlEOX9vdUKw%3D%3D)
 
 ## Top Trends in AI Worship Music (2026 Update)
 
